@@ -18,10 +18,16 @@ https://github.com/notnotnotveg/notnotnotveg.github.io/blob/master/raw-html-test
 ### Chrome Extension : LNAlyzer
 [https://chromewebstore.google.com/detail/lnalyzer/bjfinbaobaoaodlljljjfekdagldodon](https://chromewebstore.google.com/detail/lnalyzer/bjfinbaobaoaodlljljjfekdagldodon)
 
+## Background
+
+PNA: A Short Life, a Long Shadow - BSides Philadelphia talk
+
+https://www.youtube.com/watch?v=nJqqAZVWdEU
+
 ## References 
 WICG : Local Network Access Specification
 
-https://github.com/WICG/local-network-access/tree/main
+https://wicg.github.io/local-network-access/
 
 Chrome : Local Network Access 
 
@@ -30,6 +36,12 @@ https://developer.chrome.com/blog/local-network-access
 Firefox : Local Network Access 
 
 https://support.mozilla.org/en-US/kb/control-personal-device-local-network-permissions-firefox
+
+https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Local_network_access
+
+WebKit LNA implementation tracker
+
+https://bugs.webkit.org/show_bug.cgi?id=250607
 
 LNA Adoption Guide
 
