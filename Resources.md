@@ -6,13 +6,17 @@ Link to the detailed technical write up :
 https://wiki.notveg.ninja/tools/lna-port-scanning/
 
 ## PoC
-### Hosted : 
+### Hosted 
 
 https://wiki.notveg.ninja/raw-html-tests/scanner-fancy.html
 
-### Code : 
+### Code 
 
 https://github.com/notnotnotveg/notnotnotveg.github.io/blob/master/raw-html-tests/scanner-fancy.html
+
+### Video Demo 
+
+https://www.youtube.com/watch?v=4FnlYpoti6w
 
 ## Tools
 ### Chrome Extension : LNAlyzer
