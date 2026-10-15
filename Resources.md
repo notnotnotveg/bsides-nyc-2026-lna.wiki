@@ -5,6 +5,10 @@ Link to the detailed technical write up :
 
 https://wiki.notveg.ninja/tools/lna-port-scanning/
 
+## Presentation deck 
+
+https://github.com/notnotnotveg/bsides-nyc-2026-lna/blob/main/assets/BSidesNYC_LNA_Gev_Manekshaw.pdf
+
 ## PoC
 ### Hosted 
 
