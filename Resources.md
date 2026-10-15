@@ -10,7 +10,7 @@ https://wiki.notveg.ninja/tools/lna-port-scanning/
 https://github.com/notnotnotveg/bsides-nyc-2026-lna/blob/main/assets/BSidesNYC_LNA_Gev_Manekshaw.pdf
 
 ## PoC
-### Hosted 
+### Hosted (results remain local)
 
 https://wiki.notveg.ninja/raw-html-tests/scanner-fancy.html
 
